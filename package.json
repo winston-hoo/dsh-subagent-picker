@@ -1,0 +1,62 @@
+{
+  "name": "dsh-subagent-picker",
+  "version": "0.1.0",
+  "description": "在输入栏主动选择子智能体（自动 / Codex / Claude Code / 关闭），并通过系统提示与工具守卫强制生效。",
+  "private": true,
+  "type": "module",
+  "main": "src/host.js",
+  "scripts": {
+    "test": "node --test tests/host.test.mjs tests/client.test.mjs"
+  },
+  "exports": {
+    ".": "./src/host.js",
+    "./client": "./client/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "src",
+    "client",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "subagent",
+    "codex",
+    "claude-code"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winston-hoo/dsh-subagent-picker.git"
+  },
+  "homepage": "https://github.com/winston-hoo/dsh-subagent-picker#readme",
+  "bugs": {
+    "url": "https://github.com/winston-hoo/dsh-subagent-picker/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react",
+        "react-dom"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: subagent-picker
+      name: dsh-subagent-picker

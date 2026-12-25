@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent Picker",
+    "description": "Pick Auto, Codex, Claude Code, or Off for subagents right from the composer."
+  }
+}

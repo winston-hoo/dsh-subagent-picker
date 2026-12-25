@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "子智能体选择器",
+    "description": "在输入栏主动选择自动调度、Codex 子智能体、Claude Code 子智能体或关闭子智能体。"
+  }
+}
